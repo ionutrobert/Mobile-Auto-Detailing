@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  basePath: '/Mobile-Auto-Detailing',
   reactStrictMode: true,
   eslint: {
     ignoreDuringBuilds: true,
