@@ -11,7 +11,7 @@ A modern landing page for a mobile auto detailing business.
 
 ## Live Demo
 
-https://ionutrobert.github.io/mobile-auto-detailing
+https://ionutrobert.github.io/Mobile-Auto-Detailing
 
 ## Screenshots
 
